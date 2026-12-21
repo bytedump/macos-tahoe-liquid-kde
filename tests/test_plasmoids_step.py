@@ -173,7 +173,7 @@ def test_taskmanager_build_artifacts_match_install_sources():
 
     config_xml = (plasmoids.TASKMANAGER_SRC / "contents/config/main.xml").read_text()
     assert '<entry name="dockMagnification" type="Int">' in config_xml
-    assert "<default>110</default>" in config_xml
+    assert "<default>150</default>" in config_xml
 
     appearance_qml = (
         plasmoids.TASKMANAGER_SRC / "contents/ui/ConfigAppearance.qml"

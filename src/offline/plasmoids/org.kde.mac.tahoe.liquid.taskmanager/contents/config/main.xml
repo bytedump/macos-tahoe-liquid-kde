@@ -165,7 +165,7 @@
     </entry>
     <entry name="dockMagnification" type="Int">
       <label>Percentage used to magnify a hovered Dock task and its overlays.</label>
-      <default>110</default>
+      <default>150</default>
       <min>100</min>
       <max>150</max>
     </entry>
